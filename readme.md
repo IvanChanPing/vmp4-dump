@@ -122,6 +122,10 @@ size: 18
 0016: 01 00                                            ..
 ```
 
+#### Further work
+
+[ios-maps-research](https://github.com/IvanChanPing/ios-maps-research) takes this further and includes tools to keep working on it.
+
 #### Special thanks
 
 - "iOS Forensics: VMP4 File format" by Jesse Spangenberger (<a href="https://digitalforensics.io/ios-forensics-vmp4-file-format/">Blog post</a>)
